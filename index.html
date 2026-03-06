@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>French Journey 🇫🇷</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Welcome Page -->
+  <div id="welcomePage" class="page active">
+    <h1>Hello Olaoluwa! 👋</h1>
+    <p>It’s your French Journey 🇫🇷</p>
+    <p class="sweet">“Every word you learn brings you closer to your dream in Canada ❤️”</p>
+    <button id="startBtn">Start Learning</button>
+  </div>
+
+  <!-- Main App -->
+  <div id="mainApp" class="page">
+
+    <!-- Top Tab Navigation -->
+    <div class="tabs">
+      <button class="tabBtn active" data-tab="learn">Learn</button>
+      <button class="tabBtn" data-tab="quiz">Quiz</button>
+      <button class="tabBtn" data-tab="favorites">Favorites</button>
+      <button class="tabBtn" data-tab="stats">Stats</button>
+      <button class="tabBtn" id="homeBtn">Home</button>
+    </div>
+
+    <!-- Dark/Light Mode Toggle -->
+    <label class="switch">
+      <input type="checkbox" id="themeToggle">
+      <span class="slider"></span>
+    </label>
+    <p class="toggleText">Toggle Dark / Light Mode</p>
+
+    <!-- Learn Tab -->
+    <div id="learn" class="tabContent active">
+      <select id="level">
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
+
+      <div class="card" id="learnCard">
+        <p id="word">Click Learn Word</p>
+      </div>
+
+      <div class="buttons">
+        <button id="learnBtn">Learn Word</button>
+        <button id="speakBtn">🔊 French</button>
+        <button id="speakEnBtn">🔊 English</button>
+        <button id="saveBtn">💾 Save</button>
+      </div>
+
+      <div class="progressBox">
+        <p>XP Points: <span id="xp">0</span></p>
+        <div class="progressBar"><div id="progress"></div></div>
+      </div>
+
+      <p class="quote" id="quote"></p>
+      <div id="confetti"></div>
+    </div>
+
+    <!-- Quiz Tab -->
+    <div id="quiz" class="tabContent">
+      <h3>Daily Quiz</h3>
+      <p id="quizQuestion">Click start quiz</p>
+      <input id="quizInput" placeholder="Type the translation">
+      <div class="buttons">
+        <button id="quizSpeakFr">🔊 Hear French</button>
+        <button id="quizSpeakEn">🔊 Hear English</button>
+        <button id="quizBtn">Check Answer</button>
+        <button id="quizHint">Hint</button>
+      </div>
+      <p id="quizResult"></p>
+    </div>
+
+    <!-- Favorites Tab -->
+    <div id="favorites" class="tabContent">
+      <h3>Saved Phrases</h3>
+      <ul id="favList"></ul>
+    </div>
+
+    <!-- Stats Tab -->
+    <div id="stats" class="tabContent">
+      <p>Words today: <span id="counter">0</span></p>
+      <p>Learning streak: <span id="streak">1</span> days 🔥</p>
+      <div id="badges"></div>
+    </div>
+
+  </div>
+
+  <p class="footer">Built with love for your Canada journey 🇨🇦</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
